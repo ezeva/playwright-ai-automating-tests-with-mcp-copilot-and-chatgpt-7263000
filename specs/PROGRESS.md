@@ -55,6 +55,7 @@ Checklists are updated as each feature is completed. After each feature, the AI 
 - [x] Spec written in `specs/features/`
 - [x] Backend implemented (N/A – frontend only)
 - [x] Frontend implemented (logout button in TitleBar, auth.logout(), ProtectedRoute redirect; all four scenarios satisfied)
+- [x] Playwright test covers logout redirect and protected board access
 - [x] Linter/errors resolved
 
 ---
@@ -91,6 +92,7 @@ Checklists are updated as each feature is completed. After each feature, the AI 
 - [x] Spec written in `specs/features/`
 - [x] Backend implemented (getBug, updateBug, GET /api/bugs/:id, PUT /api/bugs/:id)
 - [x] Frontend implemented (click row opens EditBugModal; ID read-only, Save/Cancel, Save disabled when no changes or blank; backdrop does not close)
+- [x] Playwright test creates, opens, edits, and verifies a bug
 - [x] Linter/errors resolved
 
 ---
